@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1 id="myheading"></h1>
+        <p id="mypara"></p>
+        <p>Sum of two Numbers</p>
+        <p id="result"></p>
+        <h2>Statements in Javascript</h2>
+        <p id="demo"></p>
+
+        <script>
+            document.getElementById("myheading").innerHTML="Javascript Elements";
+            document.getElementById("mypara").innerHTML="This is my first paragraph";
+
+            var n1=5;
+            var n2=9;
+            var sum=n1+n2;
+            document.getElementById("result").innerHTML="The sum is :"+sum;
+
+            var x,y,z;
+            x=5;
+            y=6;
+            z=x=y;
+            document.getElementById("demo").innerHTML="The value of Z is :"+z+".";
+        </script>
+    </body>
+</html>
